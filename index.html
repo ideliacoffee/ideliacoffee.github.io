@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Délia | اطلب قهوتك</title>
+<meta name="claude:search" content="صفحة طلب لمقهى Délia بتصميم فاتح دافئ: العميل يختار قهوة V60 وحلويات مثل التيراميسو وبسبوسة السينابون، يشوف الإجمالي في شريط ثابت تحت، ثم يرسل الطلب عبر واتساب مع وقت وصوله.">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf4ec;--card:#fff;--ink:#3a1a16;--mute:#8a7168;--acc:#7a1f33;--onacc:#fff;--soft:#f1e4d6;--line:#ecdccb;--pat:url("<svg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'><g fill='none' stroke='%237a1f33' stroke-opacity='.16' stroke-width='1'><path d='M36 18 L39 33 L54 36 L39 39 L36 54 L33 39 L18 36 L33 33 Z'/><path d='M25 25 L36 32 L47 25 L40 36 L47 47 L36 40 L25 47 L32 36 Z'/></g></svg>");box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1d0a10;--card:#2c1119;--ink:#f5e9df;--mute:#bda2a6;--acc:#e8c9a0;--onacc:#2a0c14;--soft:#3a1823;--line:#4a2330;--pat:url("<svg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'><g fill='none' stroke='%23e8c9a0' stroke-opacity='.16' stroke-width='1'><path d='M36 18 L39 33 L54 36 L39 39 L36 54 L33 39 L18 36 L33 33 Z'/><path d='M25 25 L36 32 L47 25 L40 36 L47 47 L36 40 L25 47 L32 36 Z'/></g></svg>")}}
+:root[data-theme="dark"]{--bg:#1d0a10;--card:#2c1119;--ink:#f5e9df;--mute:#bda2a6;--acc:#e8c9a0;--onacc:#2a0c14;--soft:#3a1823;--line:#4a2330;--pat:url("<svg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'><g fill='none' stroke='%23e8c9a0' stroke-opacity='.16' stroke-width='1'><path d='M36 18 L39 33 L54 36 L39 39 L36 54 L33 39 L18 36 L33 33 Z'/><path d='M25 25 L36 32 L47 25 L40 36 L47 47 L36 40 L25 47 L32 36 Z'/></g></svg>")}
+*{box-sizing:inherit;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg) var(--pat) repeat;color:var(--ink);font-family:'Tajawal',Tahoma,sans-serif;line-height:1.5;padding-bottom:110px}
+.w{max-width:480px;margin:0 auto;padding:0 16px}
+header{text-align:center;padding:28px 0 8px}
+header svg{width:34px;height:34px;display:block;margin:0 auto 2px;stroke:var(--acc);fill:none;stroke-width:1.4}
+header h1{font-family:Georgia,serif;font-size:34px;margin:0;color:var(--acc);letter-spacing:1px}
+header p{margin:2px 0 0;color:var(--mute);font-size:14px}
+h2{font-size:15px;font-weight:800;color:var(--mute);margin:26px 0 10px;letter-spacing:.5px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;margin-bottom:12px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.top b{font-size:18px}
+.pr{color:var(--acc);font-weight:800}
+.seg{display:flex;background:var(--soft);border-radius:12px;padding:3px;margin-top:12px}
+.seg button{flex:1;border:0;background:transparent;color:var(--mute);padding:8px 4px;border-radius:10px;font:inherit;font-size:14px;cursor:pointer}
+.seg button.on{background:var(--card);color:var(--ink);font-weight:700;box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.hint{font-size:12.5px;color:var(--mute);margin-top:8px}
+.add{width:38px;height:38px;border-radius:50%;border:0;background:var(--acc);color:var(--onacc);font-size:24px;line-height:1;cursor:pointer;flex:none}
+.bar{position:fixed;inset:auto 0 0 0;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid var(--line);z-index:5}
+.go{max-width:480px;margin:0 auto;width:100%;display:flex;justify-content:space-between;align-items:center;border:0;background:var(--acc);color:var(--onacc);padding:15px 20px;border-radius:16px;font:inherit;font-size:17px;font-weight:700;cursor:pointer}
+.go:disabled{opacity:.4}
+.sh{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:flex-end;z-index:10}
+.sh.on{display:flex}
+.pan{background:var(--bg);width:100%;max-width:480px;margin:0 auto;border-radius:24px 24px 0 0;padding:20px 16px calc(20px + env(safe-area-inset-bottom,0px));max-height:90%;overflow:auto}
+.pan h3{margin:0 0 8px;font-size:20px}
+.it{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 0;border-bottom:1px solid var(--line)}
+.it small{display:block;color:var(--mute)}
+.q{display:flex;align-items:center;gap:6px}
+.q button{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;cursor:pointer}
+.tot{display:flex;justify-content:space-between;font-size:20px;font-weight:800;margin:14px 0 6px}
+input,select{width:100%;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;margin-top:10px}
+.warn{background:var(--soft);border-radius:12px;padding:9px 12px;font-size:13px;margin-top:10px;display:none}
+.wa{width:100%;margin-top:14px;padding:15px;border:0;border-radius:14px;background:#1fa855;color:#fff;font:inherit;font-size:17px;font-weight:700;cursor:pointer}
+.x{float:left;border:0;background:var(--soft);color:var(--ink);width:32px;height:32px;border-radius:50%;font-size:18px;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="w">
+<header><svg viewBox='0 0 72 72'><path d='M36 8 L40 32 L64 36 L40 40 L36 64 L32 40 L8 36 L32 32 Z'/><path d='M22 22 L36 31 L50 22 L41 36 L50 50 L36 41 L22 50 L31 36 Z'/></svg><h1>Délia</h1><p>اختر طلبك وجهزناه لك قبل لا توصل</p></header>
+<h2>القهوة</h2><div id="coffee"></div>
+<h2>الحلويات</h2><div id="dess"></div>
+</div>
+
+<div class="bar"><button class="go" id="open"><span id="cnt">السلة فاضية</span><span id="tb"></span></button></div>
+
+<div class="w"><h2>طلبك</h2><div class="card" id="order">
+<div id="cart"></div>
+<div class="tot"><span>الإجمالي</span><span id="tot">0 SR</span></div>
+<div class="warn" id="warn">الحلويات تُجهَّز بطلب مسبق، تواصل معنا قبل يوم أو يومين.</div>
+<input id="nm" placeholder="اسمك">
+<select id="eta"><option>5 دقائق</option><option>7 دقائق</option><option>10 دقائق</option><option>15 دقيقة</option><option>20 دقيقة</option></select>
+<div class="hint">كم باقي على وصولك</div>
+<h2 style="margin:18px 0 0">طريقة الدفع</h2>
+<div class="seg" id="pay"><button class="on" data-v="كاش عند الاستلام">كاش عند الاستلام</button><button data-v="تحويل">تحويل</button></div>
+<div class="hint" id="pnote">تدفع كاش لما توصل واستلم طلبك</div>
+<button class="wa" id="send">إرسال الطلب عبر واتساب</button>
+</div></div>
+
+<script>
+var PHONE="966533190074";
+var coffee=[{n:"V60 بارد",p:{"صغير":10,"كبير":12}},{n:"V60 حار",p:{"صغير":8,"كبير":10}}];
+var notes={"كولومبي":"كراميل، شوكولاتة، لوز، فانيلا خفيفة، حمضيات","إثيوبي":"ياسمين، عسل، فواكه حجرية (خوخ/مشمش)، شاي أسود/فلورال"};
+var dess=[{n:"تيراميسو",p:18},{n:"بسبوسة السينابون",p:10}];
+var cart=[];
+function $(i){return document.getElementById(i)}
+function seg(id,list,fmt){return '<div class="seg" id="'+id+'">'+list.map(function(x,j){return '<button class="'+(j?'':'on')+'" data-v="'+x+'">'+fmt(x)+'</button>'}).join("")+'</div>'}
+var h="";
+coffee.forEach(function(c,i){
+ var sz=Object.keys(c.p);
+ h+='<div class="card"><div class="top"><b>'+c.n+'</b><button class="add" data-i="'+i+'">+</button></div>'+
+ seg("or"+i,Object.keys(notes),function(x){return x})+
+ seg("sz"+i,sz,function(x){return x+" · "+c.p[x]+" SR"})+
+ '<div class="hint" id="nt'+i+'">'+notes["كولومبي"]+'</div></div>';
+});
+$("coffee").innerHTML=h;
+coffee.forEach(function(c,i){
+ ["or","sz"].forEach(function(k){
+  $(k+i).onclick=function(e){var b=e.target.closest("button");if(!b)return;
+   [].forEach.call(this.children,function(x){x.classList.remove("on")});b.classList.add("on");
+   if(k=="or")$("nt"+i).textContent=notes[b.dataset.v];};
+ });
+});
+$("coffee").onclick=function(e){var b=e.target.closest(".add");if(!b)return;var i=b.dataset.i;
+ var s=document.querySelector("#sz"+i+" .on").dataset.v,o=document.querySelector("#or"+i+" .on").dataset.v;
+ put(coffee[i].n+" - "+s+" - "+o,coffee[i].p[s],false);};
+h="";
+dess.forEach(function(d,i){h+='<div class="card"><div class="top"><div><b>'+d.n+'</b><div class="pr">'+d.p+' SR</div></div><button class="add" data-i="'+i+'">+</button></div></div>'});
+$("dess").innerHTML=h;
+$("dess").onclick=function(e){var b=e.target.closest(".add");if(!b)return;var d=dess[b.dataset.i];put(d.n,d.p,true);};
+function put(n,p,d){var f=cart.filter(function(x){return x.n==n})[0];if(f)f.q++;else cart.push({n:n,p:p,q:1,d:d});draw();}
+function draw(){
+ var t=0,c=0,hd=false,h="";
+ cart.forEach(function(x,i){t+=x.p*x.q;c+=x.q;if(x.d)hd=true;
+  h+='<div class="it"><div>'+x.n+'<small>'+(x.p*x.q)+' SR</small></div><div class="q"><button data-i="'+i+'" data-d="1">+</button><span>'+x.q+'</span><button data-i="'+i+'" data-d="-1">−</button></div></div>';});
+ $("cart").innerHTML=h;$("tot").textContent=t+" SR";
+ $("warn").style.display=hd?"block":"none";
+ $("cnt").textContent=c?"اذهب للطلب ("+c+")":"السلة فاضية";
+ $("tb").textContent=c?t+" SR":"";
+ $("cart").innerHTML=h||'<div class="hint" style="margin:0 0 6px">ما أضفت شي للحين</div>';
+ $("send").disabled=!c;$("send").style.opacity=c?1:.4;
+}
+$("cart").onclick=function(e){var b=e.target.closest("button");if(!b)return;var i=b.dataset.i;cart[i].q+=+b.dataset.d;if(cart[i].q<1)cart.splice(i,1);draw();};
+$("open").onclick=function(){$("order").scrollIntoView({behavior:"smooth",block:"center"})};
+$("pay").onclick=function(e){var b=e.target.closest("button");if(!b)return;[].forEach.call(this.children,function(x){x.classList.remove("on")});b.classList.add("on");$("pnote").textContent=b.dataset.v=="تحويل"?"بنرسل لك بيانات التحويل في الواتساب":"تدفع كاش لما توصل واستلم طلبك";};
+$("send").onclick=function(){
+ if(!cart.length)return;
+ var t=0,L=cart.map(function(x){t+=x.p*x.q;return "• "+x.n+" × "+x.q+" = "+(x.p*x.q)+" SR"});
+ var nm=$("nm").value.trim();
+ var txt="طلب جديد من Délia\n"+(nm?"الاسم: "+nm+"\n":"")+"\n"+L.join("\n")+"\n\nالإجمالي: "+t+" SR\nأوصل بعد: "+$("eta").value+"\nطريقة الدفع: "+document.querySelector("#pay .on").dataset.v;
+ window.open("https://wa.me/"+PHONE+"?text="+encodeURIComponent(txt),"_blank");
+};
+draw();
+</script>
+</body>
+</html>
